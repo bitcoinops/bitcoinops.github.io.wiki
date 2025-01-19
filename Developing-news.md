@@ -7,8 +7,6 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
-- Ecash TIDES renewed discussion: https://delvingbitcoin.org/t/ecash-tides-using-cashu-and-stratum-v2/870/
-
 ## Changing Consensus
 
 - Cleanup SF sigops: https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/64
