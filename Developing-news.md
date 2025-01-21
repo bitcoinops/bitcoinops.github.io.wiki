@@ -7,6 +7,8 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
+- Compact block reconstructions (again) https://delvingbitcoin.org/t/stats-on-compact-block-reconstructions/1052/6
+
 ## Changing Consensus
 
 - Cleanup SF sigops: https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/64
