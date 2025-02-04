@@ -7,6 +7,8 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
+- Minimal signing flow changes for TRUC channels (on Feb 4 unclear whether or not it's based on a misconception): https://delvingbitcoin.org/t/minimal-signing-flow-changes-for-truc-channels/1414/7
+
 ## Changing Consensus
 
 - Cleanup SF sigops: https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/64
