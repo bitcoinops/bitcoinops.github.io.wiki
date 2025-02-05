@@ -8,13 +8,7 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 ## News
 
 - Minimal signing flow changes for TRUC channels (on Feb 4 unclear whether or not it's based on a misconception): https://delvingbitcoin.org/t/minimal-signing-flow-changes-for-truc-channels/1414/7
-
-- Multiple Erlay topics from Delgado (harding doesn't understand
-  filtering post and asked follow-up question on post)
-
-  - https://delvingbitcoin.org/t/erlay-overview-and-current-approach/1415
-  - https://delvingbitcoin.org/t/erlay-filter-fanout-candidates-based-on-transaction-knowledge/1416 
-  - https://delvingbitcoin.org/t/erlay-select-fanout-candidates-at-relay-time-instead-of-at-relay-scheduling-time/1418
+- ZK gossip for LN channel announcements (follow up) https://delvingbitcoin.org/t/zk-gossip-for-lightning-channel-announcements/1407/17
 
 ## Changing Consensus
 
