@@ -12,9 +12,3 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## Changing Consensus
 
-- Cleanup SF sigops: https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/64
-- Timewarp 600 seconds: https://delvingbitcoin.org/t/timewarp-attack-600-second-grace-period/1326/28
-- Covenants for braidpool: https://delvingbitcoin.org/t/challenge-covenants-for-braidpool/1370/1
-- More transitory SFs: https://delvingbitcoin.org/t/transitory-soft-forks-for-consensus-cleanup-forks/1333/11
-- Deterministic tx selection (news if used for Braidpool, consensus if used to address global tx selection concerns, may be useful to describe immediately before/after DAG DAA and covenants for Braidpool which are both consensus): https://delvingbitcoin.org/t/deterministic-tx-selection-for-censorship-resistance/842/12
-- DAG difficulty adjustment algo: https://delvingbitcoin.org/t/fastest-possible-pow-via-simple-dag/1331
