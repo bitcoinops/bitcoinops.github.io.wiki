@@ -17,6 +17,11 @@ Any Optech contributor is welcome to add to this list (please be sure to include
     which I'm not overly excited to do.  It seems like he might have
     plans to publish more about this, which would be a good time to
     reconsider for inclusion in the newsletter.
+- Hybrid jamming mitigation:
+  https://delvingbitcoin.org/t/hybrid-jamming-mitigation-results-and-updates/1147/7
+  (Morehouse asks good follow-up questions; it'd be good to get
+  Kirk-Cohen's replies before writing)
 
 ## Changing Consensus
 
+- Bitcoin Forking Guide, https://delvingbitcoin.org/t/bitcoin-forking-guide/1451
