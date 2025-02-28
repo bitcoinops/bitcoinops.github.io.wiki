@@ -21,7 +21,11 @@ Any Optech contributor is welcome to add to this list (please be sure to include
   https://delvingbitcoin.org/t/hybrid-jamming-mitigation-results-and-updates/1147/7
   (Morehouse asks good follow-up questions; it'd be good to get
   Kirk-Cohen's replies before writing)
+- Antoine P on Bitcoin Core's priorities https://delvingbitcoin.org/t/antoine-poinsot-on-bitcoin-cores-priorities/1470 (Harding posted some of his own thoughts and wants to cool down a bit before trying to summarize the thread)
 
 ## Changing Consensus
 
 - Bitcoin Forking Guide, https://delvingbitcoin.org/t/bitcoin-forking-guide/1451
+- P2QRH proposal from mailing list
+- MEVil https://delvingbitcoin.org/t/best-worst-case-mevil-response/1465/
+
