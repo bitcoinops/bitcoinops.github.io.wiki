@@ -7,25 +7,8 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
-- Minimal signing flow changes for TRUC channels (on Feb 4 unclear whether or not it's based on a misconception): https://delvingbitcoin.org/t/minimal-signing-flow-changes-for-truc-channels/1414/7
-- ZK gossip for LN channel announcements (follow up) https://delvingbitcoin.org/t/zk-gossip-for-lightning-channel-announcements/1407/17
-- Reinterating [for the third time in Optech!] centralized coinjoin
-  - @harding comments: although a lot of words have been written, I'm
-    not really sure where the fundamental disagreement is.  Todd agrees
-    "here we have a form of MITM attack".  The rest feels like him hair
-    splitting, but I'd have to actually look into details to be sure,
-    which I'm not overly excited to do.  It seems like he might have
-    plans to publish more about this, which would be a good time to
-    reconsider for inclusion in the newsletter.
-- Hybrid jamming mitigation:
-  https://delvingbitcoin.org/t/hybrid-jamming-mitigation-results-and-updates/1147/7
-  (Morehouse asks good follow-up questions; it'd be good to get
-  Kirk-Cohen's replies before writing)
-- Antoine P on Bitcoin Core's priorities https://delvingbitcoin.org/t/antoine-poinsot-on-bitcoin-cores-priorities/1470 (Harding posted some of his own thoughts and wants to cool down a bit before trying to summarize the thread)
+- P2P traffic analysis, good but too fresh for 7 March newsletter https://delvingbitcoin.org/t/bitcoin-node-p2p-traffic-analysis/1490
 
 ## Changing Consensus
 
-- Bitcoin Forking Guide, https://delvingbitcoin.org/t/bitcoin-forking-guide/1451
-- P2QRH proposal from mailing list
-- MEVil https://delvingbitcoin.org/t/best-worst-case-mevil-response/1465/
 
