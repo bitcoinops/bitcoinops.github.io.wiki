@@ -11,4 +11,4 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## Changing Consensus
 
-
+- Recursive covenant with CTV and CSFS: https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGXD5f3EGyUVBc=bDoNi_nXcKmW7M_-mUZ7LOeyCCab5Nqt69Q@mail.gmail.com/T/#t
