@@ -7,8 +7,15 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
-- P2P traffic analysis, good but too fresh for 7 March newsletter https://delvingbitcoin.org/t/bitcoin-node-p2p-traffic-analysis/1490
-
 ## Changing Consensus
 
 - Recursive covenant with CTV and CSFS: https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGXD5f3EGyUVBc=bDoNi_nXcKmW7M_-mUZ7LOeyCCab5Nqt69Q@mail.gmail.com/T/#t
+- CTV+CSFS (oh, joy, a 50+ message thread of people arguing with each other): https://delvingbitcoin.org/t/ctv-csfs-can-we-reach-consensus-on-a-first-step-towards-covenants/1509
+- OP_CCV amount semantic: https://delvingbitcoin.org/t/op-checkcontractverify-and-its-amount-semantic/1527/2
+- Against allowing quantum theft (where Lopp apparently uses 2,000 words to say "disallow theft" :-) https://mailing-list.bitcoindevs.xyz/bitcoindev/CADL_X_cF=UKVa7CitXReMq8nA_4RadCF==kU4YG+0GYN97P6hQ@mail.gmail.com/
+- QR via hashed keys (another variant of Guy Fawkes signatures?): https://mailing-list.bitcoindevs.xyz/bitcoindev/CALkkCJY=dv6cZ_HoUNQybF4-byGOjME3Jt2DRr20yZqMmdJUnQ@mail.gmail.com/
+- Quantum address migration: https://github.com/chucrut/bips/blob/master/bip-xxxxx.md
+- Post-Signature Cross-Input Scripting Using the Taproot Annex: https://delvingbitcoin.org/t/post-signature-cross-input-scripting-using-the-taproot-annex/1520
+- Op-inout_amount: https://delvingbitcoin.org/t/op-inout-amount/549/
+- Q about non-recursive covenants: https://delvingbitcoin.org/t/question-about-op-ctv-and-non-recursive-covenants/1517
+- 
