@@ -23,4 +23,5 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 - Post-Signature Cross-Input Scripting Using the Taproot Annex: https://delvingbitcoin.org/t/post-signature-cross-input-scripting-using-the-taproot-annex/1520
 - Op-inout_amount: https://delvingbitcoin.org/t/op-inout-amount/549/
 - Q about non-recursive covenants: https://delvingbitcoin.org/t/question-about-op-ctv-and-non-recursive-covenants/1517
-- 
+- nSequence in consensus cleanup: https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/79
+- Ark case for CTV: https://delvingbitcoin.org/t/the-ark-case-for-ctv/1528/
