@@ -7,11 +7,6 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
-- Fee-based spam prevention for LN (@harding replied to Law on
-  2025-03-18): https://delvingbitcoin.org/t/fee-based-spam-prevention-for-lightning/1524/
-
-- Testnet3 (just in on 2025-03-18 is a proposal from AntoineP about soft forking out the difficulty carve out): https://mailing-list.bitcoindevs.xyz/bitcoindev/C899E966-6444-41EC-B977-96CFFCBF936A@sprovoost.nl/T/#t and https://mailing-list.bitcoindevs.xyz/bitcoindev/hU75DurC5XToqizyA-vOKmVtmzd3uZGDKOyXuE_ogE6eQ8tPCrvX__S08fG_nrW5CjH6IUx7EPrq8KwM5KFy9ltbFBJZQCHR2ThoimRbMqU=@protonmail.com/T/#u
-
 ## Changing Consensus
 
 - Recursive covenant with CTV and CSFS: https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGXD5f3EGyUVBc=bDoNi_nXcKmW7M_-mUZ7LOeyCCab5Nqt69Q@mail.gmail.com/T/#t
