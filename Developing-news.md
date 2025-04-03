@@ -9,6 +9,7 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 - https://delvingbitcoin.org/t/cluster-mempool-partitioning-attacks/1548 (too new; derived from discussion we've already covered several times)
 - https://delvingbitcoin.org/t/overflow-handling-in-script/1549 (too new; maybe a changing consensus topic next month)
+- https://delvingbitcoin.org/t/ibd-booster-speeding-up-ibd-with-pre-generated-hints-poc/1562
 
 ## Changing Consensus
 
