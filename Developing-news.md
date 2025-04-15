@@ -13,7 +13,9 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## Changing Consensus
 
-- OP_CCV amount semantic: https://delvingbitcoin.org/t/op-checkcontractverify-and-its-amount-semantic/1527/2
 - Op-inout_amount: https://delvingbitcoin.org/t/op-inout-amount/549/
-- nSequence in consensus cleanup: https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/79
-- Consensus cleanup BIPs
+- Post quantum signatures: https://mailing-list.bitcoindevs.xyz/bitcoindev/76c5ec26-5fd5-4746-86ed-89d2c8e28cbc@mattcorallo.com/T/#t
+- Substring search: https://mailing-list.bitcoindevs.xyz/bitcoindev/e1c28747-ccc9-4d14-a93f-77dbe08a0ba9n@googlegroups.com/T/#t
+- Path to general computation on Bitcoin with OP_CAT https://delvingbitcoin.org/t/the-path-to-general-computation-on-bitcoin-with-op-cat/1106
+- Post-sig cross-input scripting: https://delvingbitcoin.org/t/post-signature-cross-input-scripting-using-the-taproot-annex/1520/3
+- Overflow handling in script: https://delvingbitcoin.org/t/overflow-handling-in-script/1549
