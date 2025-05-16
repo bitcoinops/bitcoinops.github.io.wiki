@@ -7,16 +7,4 @@ Any Optech contributor is welcome to add to this list (please be sure to include
 
 ## News
 
-- https://delvingbitcoin.org/t/cluster-mempool-partitioning-attacks/1548 (too new; derived from discussion we've already covered several times)
-- https://delvingbitcoin.org/t/overflow-handling-in-script/1549 (too new; maybe a changing consensus topic next month)
-- https://delvingbitcoin.org/t/ibd-booster-speeding-up-ibd-with-pre-generated-hints-poc/1562
-- Bitcoin Core vulnerability disclosures after most recent release, ML
-
 ## Changing Consensus
-
-- Op-inout_amount: https://delvingbitcoin.org/t/op-inout-amount/549/
-- Post quantum signatures: https://mailing-list.bitcoindevs.xyz/bitcoindev/76c5ec26-5fd5-4746-86ed-89d2c8e28cbc@mattcorallo.com/T/#t
-- Substring search: https://mailing-list.bitcoindevs.xyz/bitcoindev/e1c28747-ccc9-4d14-a93f-77dbe08a0ba9n@googlegroups.com/T/#t
-- Path to general computation on Bitcoin with OP_CAT https://delvingbitcoin.org/t/the-path-to-general-computation-on-bitcoin-with-op-cat/1106
-- Post-sig cross-input scripting: https://delvingbitcoin.org/t/post-signature-cross-input-scripting-using-the-taproot-annex/1520/3
-- Overflow handling in script: https://delvingbitcoin.org/t/overflow-handling-in-script/1549
